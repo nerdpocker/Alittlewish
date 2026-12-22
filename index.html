@@ -340,7 +340,7 @@ footer{text-align:center;color:var(--mute);font-size:1rem;padding-bottom:50px}
   };
   /* ================= end of editable words ================= */
   document.querySelectorAll("[data-t]").forEach(function(e){e.innerHTML=TEXT[e.getAttribute("data-t")]});
-  $("n1").textContent=TEXT.toName;$("n2").textContent=TEXT.toName;$("n3").textContent=TEXT.fromName;
+  $("n1").textContent="My Kai";$("n2").previousSibling.textContent="";$("n2").style.display="none";$("n3").textContent=TEXT.fromName;
   $("prog").textContent=TEXT.progress.replace("{n}",0);
   $("yr").textContent=new Date().getFullYear();
   var ST=[document.querySelector(".hero"),document.querySelector("section.tree"),$("letterSec")];
